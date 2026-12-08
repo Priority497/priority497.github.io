@@ -3,75 +3,121 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Xiangrun Li | Shandong University</title>
-  <meta name="description" content="Xiangrun Li studies cross-modal information retrieval at Shandong University's iLearn Lab.">
+  <title>Xiangrun Li - Homepage</title>
+  <meta name="description" content="Xiangrun Li studies cross-modal information retrieval at the iLearn Lab, School of Software, Shandong University.">
+  <link rel="canonical" href="https://priority497.github.io/">
+  <link rel="stylesheet" href="assets/css/main.css">
   <link rel="stylesheet" href="style.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body id="top">
-  <header>
-    <nav aria-label="Page sections">
-      <a class="home" href="#top">Homepage</a>
-      <a href="#about">About Me</a>
-      <a href="#news">News</a>
-      <a href="#publications">Publications</a>
-      <a href="#honors">Honors and Awards</a>
-      <a href="#education">Education</a>
-    </nav>
-  </header>
-  <main>
-    <aside aria-labelledby="name">
-      <img class="portrait" src="portrait.jpg" width="533" height="800" alt="Xiangrun Li in front of a pagoda">
-      <div>
-        <h1 id="name">Xiangrun Li</h1>
-        <p>Shandong University</p>
-        <p>School of Software<br>iLearn Lab</p>
-        <ul class="profiles">
-          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1a8 8 0 0 0-8 8c0 6 8 14 8 14s8-8 8-14a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg>Jinan, China</li>
-          <li><a href="https://github.com/Priority497"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.08.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.24.83 1.24.83.72 1.24 1.88.88 2.34.67.07-.52.28-.88.51-1.08-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .68-.22 2.2.82a7.7 7.7 0 0 1 4 0c1.52-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.52.56.83 1.28.83 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.74.54 1.5v2.18c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/></svg>GitHub</a></li>
-          <li><a href="https://scholar.google.com/citations?user=whc3q1EAAAAJ&amp;hl=en"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m0 8 12-5 12 5-12 5L3 9.3V16H1V8.5Zm5 4 7 3 7-3v5c-4 3-10 3-14 0Z"/></svg>Google Scholar</a></li>
-        </ul>
+  <header class="masthead">
+    <div class="masthead__inner-wrap">
+      <div class="masthead__menu">
+        <nav id="site-nav" class="greedy-nav" aria-label="Page sections">
+          <button class="hidden" type="button" aria-label="More sections" aria-controls="more-sections" aria-expanded="false">
+            <span class="navicon" aria-hidden="true"></span>
+          </button>
+          <ul class="visible-links">
+            <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#top">Homepage</a></li>
+            <li class="masthead__menu-item"><a href="#about">About Me</a></li>
+            <li class="masthead__menu-item"><a href="#news">News</a></li>
+            <li class="masthead__menu-item"><a href="#publications">Publications</a></li>
+            <li class="masthead__menu-item"><a href="#honors">Honors and Awards</a></li>
+            <li class="masthead__menu-item"><a href="#education">Educations</a></li>
+          </ul>
+          <ul id="more-sections" class="hidden-links hidden"></ul>
+        </nav>
       </div>
-    </aside>
-    <article>
-      <section id="about" aria-label="About me">
-        <p>I’m a master’s student in Software Engineering at <a href="https://www.sdu.edu.cn/">Shandong University</a>, where I work with <a href="https://faculty.sdu.edu.cn/huyupeng1/en/index.htm">Prof. Yupeng Hu</a> in the <a href="https://ilearn.qd.sdu.edu.cn/en/Home.htm">iLearn Lab</a>. I received my bachelor’s degree in Software Engineering from Qingdao University of Science and Technology in 2025.</p>
-        <p>My research focuses on <strong>cross-modal information retrieval</strong>. In particular, I study how to retrieve an image using a reference photo and a written description of what should change.</p>
-      </section>
-      <section id="news">
-        <h2><span aria-hidden="true">🔥</span> News</h2>
-        <ul class="news"><li><strong>AAAI 2027</strong> · Our paper <a href="#notice">NOTICE</a> was accepted to the AAAI Conference on Artificial Intelligence.</li></ul>
-      </section>
-      <section id="publications">
-        <h2><span aria-hidden="true">📝</span> Publications</h2>
-        <div id="notice" class="publication">
-          <figure>
-            <a href="notice-fashioniq.png" aria-label="View the full-size FashionIQ results for NOTICE">
-              <img src="notice-fashioniq.png" width="974" height="615" alt="FashionIQ recall results at four levels of training noise">
-              <span class="venue">AAAI 2027</span>
-            </a>
-          </figure>
-          <div class="details">
-            <h3><a href="https://github.com/Priority497/AAAI27-NOTICE">NOTICE: Relation-Level Noise Benchmark and Reliability Calibration for Composed Image Retrieval</a></h3>
-            <p><strong>Xiangrun Li</strong>, Zixu Li, Zhiwei Chen, Zhiheng Fu, Mingyu Zhang, Fangxu Liu, and Yupeng Hu</p>
-            <ul class="summary">
-              <li>We benchmark how well models retrieve an image from a reference photo and an edit description when some training queries are paired with the wrong target.</li>
-              <li>NOTICE estimates the reliability of each query–target pair and uses that estimate to weight a calibration loss during training. We evaluate it on FashionIQ and CIRR.</li>
-            </ul>
-            <a href="https://github.com/Priority497/AAAI27-NOTICE">Code and benchmark data</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <aside class="sidebar sticky" aria-label="Author profile">
+      <div class="profile_box">
+        <div class="author__avatar">
+          <img class="author__avatar" src="portrait.jpg" alt="Xiangrun Li in front of the Giant Wild Goose Pagoda">
+        </div>
+        <div class="author__content">
+          <h1 class="author__name">Xiangrun Li</h1>
+          <p class="author__bio">Shandong University</p>
+        </div>
+        <div class="author__urls-wrapper">
+          <ul class="author__urls social-icons">
+            <li><div class="affiliation">School of Software<br>iLearn Lab</div></li>
+            <li><i class="fa fa-fw fa-map-marker" aria-hidden="true"></i> Jinan, China</li>
+            <li><a href="mailto:15288825435@163.com" title="15288825435@163.com"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
+            <li><a href="https://github.com/Priority497"><i class="fab fa-fw fa-github" aria-hidden="true"></i> Github</a></li>
+            <li><a href="https://scholar.google.com/citations?user=whc3q1EAAAAJ&amp;hl=en"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i> Google Scholar</a></li>
+          </ul>
+          <div class="author__urls_sm">
+            <a href="mailto:15288825435@163.com" aria-label="Email Xiangrun Li" title="15288825435@163.com"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i></a>
+            <a href="https://github.com/Priority497" aria-label="GitHub"><i class="fab fa-fw fa-github" aria-hidden="true"></i></a>
+            <a href="https://scholar.google.com/citations?user=whc3q1EAAAAJ&amp;hl=en" aria-label="Google Scholar"><i class="fas fa-fw fa-graduation-cap" aria-hidden="true"></i></a>
           </div>
         </div>
-      </section>
-      <section id="honors">
-        <h2><span aria-hidden="true">🏅</span> Honors and Awards</h2>
-        <ul><li><strong>Nov 2024</strong> · Shandong Provincial Scholarship</li></ul>
-      </section>
-      <section id="education">
-        <h2><span aria-hidden="true">🎓</span> Education</h2>
-        <ul>
-          <li><strong>2025 – present</strong> · Shandong University, School of Software. Master’s program in Software Engineering.</li>
-          <li><strong>2021 – 2025</strong> · Qingdao University of Science and Technology, School of Information Science and Technology. Bachelor’s degree in Software Engineering.</li>
-        </ul>
-      </section>
+      </div>
+    </aside>
+
+    <article class="page" aria-label="Academic profile">
+      <div class="page__inner-wrap">
+        <div class="page__content">
+          <section id="about" aria-label="About me">
+            <p>I am a master’s student in Software Engineering at the <a href="https://www.sc.sdu.edu.cn/">School of Software</a>, <a href="https://www.en.sdu.edu.cn/">Shandong University</a>. I work with <a href="https://faculty.sdu.edu.cn/huyupeng1/en/index.htm">Prof. Yupeng Hu</a> in the <a href="https://ilearn.qd.sdu.edu.cn/en/Home.htm">iLearn Lab</a>. In 2025, I received my bachelor’s degree in Software Engineering from <a href="https://en.qust.edu.cn/">Qingdao University of Science and Technology</a>.</p>
+            <p>My research focuses on cross-modal information retrieval. I am particularly interested in the following topics.</p>
+            <ul>
+              <li>🔍 <strong>Composed image retrieval using a reference photo and a written edit</strong></li>
+              <li>🧩 <strong>Relation-level noise in image–text–image triplets</strong></li>
+              <li>⚖️ <strong>Learning reliable matches from noisy retrieval data</strong></li>
+            </ul>
+          </section>
+
+          <section id="news" aria-labelledby="news-heading">
+            <h2 class="section-title" id="news-heading">🔥 News</h2>
+            <div class="news-box">
+              <ul>
+                <li><strong><time datetime="2026-12" title="Homepage announcement, December 2026">2026.12</time></strong> 🎉 Our paper <a href="#notice">NOTICE</a> has been accepted to AAAI 2027.</li>
+                <li><strong><time datetime="2025-09">2025.09</time></strong> I began my master’s in Software Engineering at Shandong University.</li>
+                <li><strong><time datetime="2024-11">2024.11</time></strong> 🎉 I received the Shandong Provincial Scholarship.</li>
+              </ul>
+            </div>
+          </section>
+
+          <section id="publications" aria-labelledby="publications-heading">
+            <h2 class="section-title" id="publications-heading">📝 Publications</h2>
+            <div class="paper-box" id="notice">
+              <div class="paper-box-image">
+                <a class="paper-figure" href="notice-overview.png" aria-label="View the full-size NOTICE method overview">
+                  <span class="badge">AAAI 2027</span>
+                  <img src="notice-overview.png" width="820" height="340" alt="NOTICE estimates the reliability of a reference image, edit and target image, then uses that estimate to calibrate the training objective.">
+                </a>
+              </div>
+              <div class="paper-box-text">
+                <h3 class="paper-title"><a href="https://github.com/Priority497/AAAI27-NOTICE">NOTICE: Relation-Level Noise Benchmark and Reliability Calibration for Composed Image Retrieval</a></h3>
+                <p><strong>Xiangrun Li</strong>, Zixu Li, Zhiwei Chen, Zhiheng Fu, Mingyu Zhang, Fangxu Liu, and Yupeng Hu</p>
+                <p><strong><a href="https://github.com/Priority497/AAAI27-NOTICE/blob/main/train_NOTICE.py">Code</a></strong></p>
+                <ul class="paper-points">
+                  <li>We introduce Noise-CIR, a benchmark for cases where the images and edit description look plausible on their own, but the target image fails to satisfy the requested change.</li>
+                  <li>NOTICE estimates whether each training triplet is reliable. It uses reliable triplets to distinguish the target from competing images and limits how strongly the model learns from an unreliable target.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section id="honors" aria-labelledby="honors-heading">
+            <h2 class="section-title" id="honors-heading">🎖 Honors and Awards</h2>
+            <ul><li><em>2024.11</em>, Shandong Provincial Scholarship.</li></ul>
+          </section>
+
+          <section id="education" aria-labelledby="education-heading">
+            <h2 class="section-title" id="education-heading">📖 Educations</h2>
+            <ul>
+              <li><em>2025.09 – present</em>, Master’s student in Software Engineering, School of Software, <a href="https://www.en.sdu.edu.cn/">Shandong University</a>, supervised by <a href="https://faculty.sdu.edu.cn/huyupeng1/en/index.htm">Prof. Yupeng Hu</a>.</li>
+              <li><em>2021 – 2025</em>, Bachelor’s degree in Software Engineering, School of Information Science and Technology, <a href="https://en.qust.edu.cn/">Qingdao University of Science and Technology</a>.</li>
+            </ul>
+          </section>
+        </div>
+      </div>
     </article>
   </main>
 </body>
