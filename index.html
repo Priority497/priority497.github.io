@@ -3,68 +3,74 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#183e38">
   <title>Xiangrun Li | Shandong University</title>
-  <meta name="description" content="Xiangrun Li is a master's student in software engineering at Shandong University. His research focuses on cross-modal information retrieval.">
+  <meta name="description" content="Xiangrun Li studies cross-modal information retrieval at Shandong University's iLearn Lab.">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
   <header>
-    <div class="mast">
-      <a class="home" href="#top">Xiangrun Li</a>
-      <nav aria-label="Page sections">
-        <a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#education">Education</a><a href="#honors">Honors</a>
-      </nav>
-    </div>
+    <nav aria-label="Page sections">
+      <a class="home" href="#top">Homepage</a>
+      <a href="#about">About Me</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#honors">Honors and Awards</a>
+      <a href="#education">Education</a>
+    </nav>
   </header>
-  <main id="top">
-    <aside aria-label="Profile">
-      <img class="portrait" src="portrait.jpg" width="533" height="800" alt="Xiangrun Li standing in front of a pagoda">
-      <div class="identity">
-        <h2>Shandong University</h2>
-        <p>School of Software</p>
-        <a class="lab" href="https://ilearn.qd.sdu.edu.cn/en/Home.htm">iLearn Lab</a>
-        <div class="profiles">
-          <a href="https://github.com/Priority497">GitHub</a>
-          <a href="https://scholar.google.com/citations?user=whc3q1EAAAAJ&amp;hl=en">Google Scholar</a>
-        </div>
+  <main>
+    <aside aria-labelledby="name">
+      <img class="portrait" src="portrait.jpg" width="533" height="800" alt="Xiangrun Li in front of a pagoda">
+      <div>
+        <h1 id="name">Xiangrun Li</h1>
+        <p>Shandong University</p>
+        <p>School of Software<br>iLearn Lab</p>
+        <ul class="profiles">
+          <li><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 1a8 8 0 0 0-8 8c0 6 8 14 8 14s8-8 8-14a8 8 0 0 0-8-8Zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"/></svg>Jinan, China</li>
+          <li><a href="https://github.com/Priority497"><svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.08.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.81.06 1.24.83 1.24.83.72 1.24 1.88.88 2.34.67.07-.52.28-.88.51-1.08-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.83-2.15-.08-.2-.36-1.02.08-2.12 0 0 .68-.22 2.2.82a7.7 7.7 0 0 1 4 0c1.52-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.52.56.83 1.28.83 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.74.54 1.5v2.18c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/></svg>GitHub</a></li>
+          <li><a href="https://scholar.google.com/citations?user=whc3q1EAAAAJ&amp;hl=en"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m0 8 12-5 12 5-12 5L3 9.3V16H1V8.5Zm5 4 7 3 7-3v5c-4 3-10 3-14 0Z"/></svg>Google Scholar</a></li>
+        </ul>
       </div>
     </aside>
     <article>
-      <section id="about" class="intro" aria-labelledby="name">
-        <h1 id="name">Xiangrun Li</h1>
-        <p class="translation">Master’s student in Software Engineering</p>
-        <p class="bio">I’m a master’s student at Shandong University’s School of Software, where I work with <a href="https://faculty.sdu.edu.cn/huyupeng1/en/index.htm">Prof. Yupeng Hu</a> in the iLearn Lab.</p>
-        <p class="bio">I study <strong>cross-modal information retrieval</strong>. I’m interested in how a search system can connect a query in one modality, such as a written description, to relevant material in another, such as a photograph.</p>
+      <section id="about" aria-label="About me">
+        <p>I’m a master’s student in Software Engineering at <a href="https://www.sdu.edu.cn/">Shandong University</a>, where I work with <a href="https://faculty.sdu.edu.cn/huyupeng1/en/index.htm">Prof. Yupeng Hu</a> in the <a href="https://ilearn.qd.sdu.edu.cn/en/Home.htm">iLearn Lab</a>. I received my bachelor’s degree in Software Engineering from Qingdao University of Science and Technology in 2025.</p>
+        <p>My research focuses on <strong>cross-modal information retrieval</strong>. In particular, I study how to retrieve an image using a reference photo and a written description of what should change.</p>
       </section>
-      <section id="news" aria-labelledby="news-title">
-        <h2 id="news-title">News</h2>
-        <div class="row"><span class="date">AAAI 2027</span><p>Our paper, <strong>NOTICE</strong>, was accepted to the AAAI Conference on Artificial Intelligence.</p></div>
+      <section id="news">
+        <h2><span aria-hidden="true">🔥</span> News</h2>
+        <ul class="news"><li><strong>AAAI 2027</strong> · Our paper <a href="#notice">NOTICE</a> was accepted to the AAAI Conference on Artificial Intelligence.</li></ul>
       </section>
-      <section id="publications" aria-labelledby="pub-title">
-        <h2 id="pub-title">Selected Publications</h2>
-        <div class="row publication"><span class="date">AAAI 2027</span><div>
-          <h3><a href="https://github.com/Priority497/AAAI27-NOTICE">NOTICE: Relation-Level Noise Benchmark and Reliability Calibration for Composed Image Retrieval</a></h3>
-          <p><strong>Xiangrun Li</strong>, Zixu Li, Zhiwei Chen, Zhiheng Fu, Mingyu Zhang, Fangxu Liu, and Yupeng Hu</p>
-        </div></div>
-        <div class="row publication"><span class="date">SemEval 2024</span><div>
-          <h3><a href="https://aclanthology.org/2024.semeval-1.71/">Team QUST at SemEval-2024 Task 8: A Comprehensive Study of Monolingual and Multilingual Approaches for Detecting AI-generated Text</a></h3>
-          <p>Xiaoman Xu, <strong>Xiangrun Li</strong>, Taihang Wang, Jianxiang Tian, and Ye Jiang</p>
-        </div></div>
-        <div class="row publication"><span class="date">MediaEval 2023</span><div>
-          <h3><a href="https://ceur-ws.org/Vol-3658/paper11.pdf">Ensemble Pre-trained Multimodal Models for Image-text Retrieval in the NewsImages MediaEval 2023</a></h3>
-          <p>Taihang Wang, Jianxiang Tian, <strong>Xiangrun Li</strong>, Xiaoman Xu, and Ye Jiang</p>
-          <a class="code" href="https://github.com/xxm1215/qust_mediaeval2023">Project code on GitHub</a>
-        </div></div>
+      <section id="publications">
+        <h2><span aria-hidden="true">📝</span> Publications</h2>
+        <div id="notice" class="publication">
+          <figure>
+            <a href="notice-fashioniq.png" aria-label="View the full-size FashionIQ results for NOTICE">
+              <img src="notice-fashioniq.png" width="974" height="615" alt="FashionIQ recall results at four levels of training noise">
+              <span class="venue">AAAI 2027</span>
+            </a>
+          </figure>
+          <div class="details">
+            <h3><a href="https://github.com/Priority497/AAAI27-NOTICE">NOTICE: Relation-Level Noise Benchmark and Reliability Calibration for Composed Image Retrieval</a></h3>
+            <p><strong>Xiangrun Li</strong>, Zixu Li, Zhiwei Chen, Zhiheng Fu, Mingyu Zhang, Fangxu Liu, and Yupeng Hu</p>
+            <ul class="summary">
+              <li>We benchmark how well models retrieve an image from a reference photo and an edit description when some training queries are paired with the wrong target.</li>
+              <li>NOTICE estimates the reliability of each query–target pair and uses that estimate to weight a calibration loss during training. We evaluate it on FashionIQ and CIRR.</li>
+            </ul>
+            <a href="https://github.com/Priority497/AAAI27-NOTICE">Code and benchmark data</a>
+          </div>
+        </div>
       </section>
-      <section id="education" aria-labelledby="edu-title">
-        <h2 id="edu-title">Education</h2>
-        <div class="row"><span class="date">2025 – present</span><div><h3>Shandong University</h3><p>Master’s program in Software Engineering, School of Software</p></div></div>
-        <div class="row"><span class="date">2021 – 2025</span><div><h3>Qingdao University of Science and Technology</h3><p>Bachelor’s degree in Software Engineering, School of Information Science and Technology</p></div></div>
+      <section id="honors">
+        <h2><span aria-hidden="true">🏅</span> Honors and Awards</h2>
+        <ul><li><strong>Nov 2024</strong> · Shandong Provincial Scholarship</li></ul>
       </section>
-      <section id="honors" aria-labelledby="honors-title">
-        <h2 id="honors-title">Honors &amp; Awards</h2>
-        <div class="row"><time class="date" datetime="2024-11">Nov 2024</time><p>Shandong Provincial Scholarship</p></div>
+      <section id="education">
+        <h2><span aria-hidden="true">🎓</span> Education</h2>
+        <ul>
+          <li><strong>2025 – present</strong> · Shandong University, School of Software. Master’s program in Software Engineering.</li>
+          <li><strong>2021 – 2025</strong> · Qingdao University of Science and Technology, School of Information Science and Technology. Bachelor’s degree in Software Engineering.</li>
+        </ul>
       </section>
     </article>
   </main>
